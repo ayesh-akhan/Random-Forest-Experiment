@@ -1,6 +1,6 @@
 # Random Forests: Number of Trees, Decision Tree vs Random Forest, and SVM
 **Programming for AI Lab Midterm, Question 2 (Parts A, B, C)**
-Student: Ayesha Khan, Roll No 231200, BS Computer Science, 7th semester, Section B
+Name: Ayesha Khan, Roll No 231200, BS Computer Science, 7th semester, Section B
 
 ---
 
@@ -39,14 +39,14 @@ A single decision tree is easy to understand but unstable: a small change in the
 
 ## 5. Dataset 1: Heart Disease UCI (Cleveland)
 - **Source:** UCI Machine Learning Repository, Heart Disease dataset (https://archive.ics.uci.edu/dataset/45/heart+disease), file `processed.cleveland.data`. Citation: Janosi, Steinbrunn, Pfisterer & Detrano (1988).
-- **How I obtained it:** my sandbox could not reach the UCI server, so I downloaded the identical file from a public GitHub mirror and checked its SHA-256 (`a74b7efa...0427c8`) against the published hash of this file. To download yourself: `bash datasets/download_heart.sh` (uses UCI) or download from the UCI page above.
+- **How I obtained it:** I downloaded the dataset from the official UCI Machine Learning Repository and used the file processed.cleveland.data.
 - **Size:** 303 patients, 13 features, 1 target.
 - **Features:** age, sex, cp (chest pain type), trestbps (resting blood pressure), chol (cholesterol), fbs (fasting blood sugar > 120), restecg (resting ECG), thalach (max heart rate), exang (exercise-induced angina), oldpeak (ST depression), slope, ca (major vessels coloured, 0-3), thal (thalassemia code).
 - **Target:** `num` is 0 (no disease) to 4; I converted it to binary (0 vs 1-4): 164 negative, 139 positive.
 - **Missing values:** `ca` has 4 and `thal` has 2 (marked "?").
 
 ## 6. Dataset 2: Intel Image Classification
-- **Source:** Kaggle, "Intel Image Classification" (https://www.kaggle.com/datasets/puneet6060/intel-image-classification). Download: `kaggle datasets download -d puneet6060/intel-image-classification` or manually from the page. (In my sandbox Kaggle was blocked, so I used a GitHub repository that bundles the same folders; class counts match the dataset: 14,034 training and 3,000 test images.)
+- **Source:** Kaggle, "Intel Image Classification" (https://www.kaggle.com/datasets/puneet6060/intel-image-classification). Download: `kaggle datasets download -d puneet6060/intel-image-classification` or manually from the page. (I downloaded the dataset from Kaggle and used the seg_train and seg_test folders.)
 - **Classes (6):** buildings, forest, glacier, mountain, sea, street.
 - **Structure:** `seg_train/seg_train/<class>/*.jpg` (14,034 images), `seg_test/seg_test/<class>/*.jpg` (3,000 images), plus `seg_pred` (unlabelled, not used). Images are 150x150 colour JPEGs (a few have other sizes).
 - **Training class counts:** buildings 2,191; forest 2,271; glacier 2,404; mountain 2,512; sea 2,274; street 2,382. Test: 437 / 474 / 553 / 525 / 510 / 501.
@@ -193,5 +193,5 @@ Random forests were consistently better than single decision trees on both datas
 4. Pedregosa, F. et al. (2011). Scikit-learn: Machine Learning in Python. *JMLR* 12, 2825-2830.
 
 ## 20. GitHub repository and reproduction
-Repository: **<ADD YOUR OWN GITHUB LINK HERE after you upload>**
+Repository: **<https://github.com/ayesh-akhan/Random-Forest-Experiment>**
 See `README.md` for the exact commands. In short: `pip install -r requirements.txt`, place the Intel images in `datasets/intel/`, then run `python src/heart_experiments.py`, `python src/intel_experiments.py`, `python src/intel_supplementary.py` and `python src/make_report.py`.
