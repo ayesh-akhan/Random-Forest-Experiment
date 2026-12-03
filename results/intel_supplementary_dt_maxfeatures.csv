@@ -1,0 +1,7 @@
+model,seed,test_accuracy,train_time_s
+DT max_features=None (default),42,0.446,44.19656967799983
+DT max_features=None (default),1,0.43966666666666665,44.656319236999934
+DT max_features=None (default),2,0.44333333333333336,45.52257583900018
+DT max_features='sqrt',42,0.409,0.896170346999952
+DT max_features='sqrt',1,0.4146666666666667,0.8837563479996788
+DT max_features='sqrt',2,0.41,0.9102143730001444

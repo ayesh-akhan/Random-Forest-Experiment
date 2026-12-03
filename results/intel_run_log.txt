@@ -1,0 +1,20 @@
+train (14034, 3072) test (3000, 3072) classes ['buildings', 'forest', 'glacier', 'mountain', 'sea', 'street']
+[exp1] seed=42 n=1 acc=0.4183 time=0.5s
+[exp1] seed=42 n=10 acc=0.5253 time=5.4s
+[exp1] seed=42 n=50 acc=0.5863 time=26.0s
+[exp1] seed=42 n=100 acc=0.6007 time=52.8s
+[exp1] seed=42 n=300 acc=0.6167 time=156.1s
+[exp1] seed=1 n=1 acc=0.3943 time=0.6s
+[exp1] seed=1 n=10 acc=0.5317 time=5.3s
+[exp1] seed=1 n=50 acc=0.5907 time=25.7s
+[exp1] seed=1 n=100 acc=0.6037 time=51.1s
+[exp1] seed=1 n=300 acc=0.6143 time=152.4s
+[exp1] seed=2 n=1 acc=0.4130 time=0.5s
+[exp1] seed=2 n=10 acc=0.5310 time=5.0s
+[exp1] seed=2 n=50 acc=0.5867 time=24.6s
+[exp1] seed=2 n=100 acc=0.6100 time=49.6s
+[exp1] seed=2 n=300 acc=0.6107 time=150.2s
+[exp2/3] Decision Tree: {'model': 'Decision Tree', 'test_accuracy': 0.446, 'train_time_s': 46.701923464999936, 'train_accuracy': 0.9992874447769702}
+[exp2/3] Random Forest: {'model': 'Random Forest', 'test_accuracy': 0.6006666666666667, 'train_time_s': 51.609736313999974, 'train_accuracy': 0.9991449337323642}
+[exp2/3] SVM (RBF): {'model': 'SVM (RBF)', 'test_accuracy': 0.6483333333333333, 'train_time_s': 153.05032306599992, 'train_accuracy': 0.7907937865184552}
+DONE
